@@ -42,8 +42,8 @@
 |[Close](https://thenounproject.com/term/close/82442/)|[Dmitry Mamaev](https://thenounproject.com/shushpo)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Pickaxe](https://thenounproject.com/term/dig/85674/)|[Andrew Searles](https://thenounproject.com/acsearles/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Arrow](https://thenounproject.com/term/arrow/95692/)|[Hafizh](https://thenounproject.com/hfzh/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|||[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|||[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Ghost](https://thenounproject.com/term/ghost/147381/)|[Eward Somers](https://thenounproject.com/eward2)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Portal](https://thenounproject.com/term/portal/63273/)|[Andrew Hainen](https://thenounproject.com/ahainen)|[Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)|
 |||[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |||[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |||[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|

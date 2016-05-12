@@ -91,7 +91,7 @@
 |[The Creation Of Adam](https://thenounproject.com/term/michelangelo/340290)|[Priscilla Alves](https://thenounproject.com/priscilla3)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Poppy](https://thenounproject.com/term/poppy/143635)|[Anna Hatzisavas](https://thenounproject.com/annahatzisavas)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Ballerina](https://thenounproject.com/term/ballerina/330245)|[Nikita Kozin](https://thenounproject.com/kozinn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Water lily](https://thenounproject.com/term/water-lilly/195258)|[Nicole Portantiere](https://thenounproject.com/NicolePortantiere)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Water lilly](https://thenounproject.com/term/water-lilly/195258)|[Nicole Portantiere](https://thenounproject.com/NicolePortantiere)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Hat](https://thenounproject.com/term/hat/47454)|[Norbert de Graaff](https://thenounproject.com/norbert.degraaff)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Nest](https://thenounproject.com/term/nest/175879)|[Friedrich Santana](https://thenounproject.com/friedrichsantana)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Icicle](https://thenounproject.com/term/icicle/8110)|[Anna Weiss](https://thenounproject.com/The%20Moza)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|

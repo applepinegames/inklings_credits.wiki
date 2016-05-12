@@ -114,7 +114,7 @@
 |[Arabesque](https://thenounproject.com/term/arabesque/345353)|[Sévag Malkedjian](https://thenounproject.com/sevag)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Church](https://thenounproject.com/term/church/6220)|[Richard C. Vervoorn](https://thenounproject.com/r.c.vervoorn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[A (kana)](https://en.wikipedia.org/wiki/A_(kana)#/media/File:Japanese_Hiragana_kyokashotai_A.svg)|[Squilibob](https://en.wikipedia.org/wiki/User:Squilibob)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-
+|[Infinity](https://thenounproject.com/term/infinity/43512/)|[Chang Kim](https://thenounproject.com/changkyun)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 
 
 # Sounds 

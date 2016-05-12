@@ -66,36 +66,36 @@
 |[Refresh](https://thenounproject.com/term/refresh/9959/)|[Amos](https://thenounproject.com/amos)|[Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)|
 |[Flash](https://thenounproject.com/term/flash/101462/)|[artworkbean](https://thenounproject.com/artworkbean/) |[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Stopwatch](https://thenounproject.com/term/stopwatch/8152/)|[Lemon Liu](https://thenounproject.com/lemonliu)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[](https://thenounproject.com/term/shovel/117081)|||
-|[](https://thenounproject.com/term/bee/315963)|||
-|[](https://thenounproject.com/term/bridge/396486)|||
-|[](https://thenounproject.com/term/dinosaur/13786)|||
-|[](https://thenounproject.com/term/dollar/4037)|||
-|[](https://thenounproject.com/term/chalk/203045)|||
-|[](https://thenounproject.com/term/rainbow/291572)|||
-|[](https://thenounproject.com/term/cloud/285528)|||
-|[](https://thenounproject.com/term/asteroid/217648)|||
-|[](https://thenounproject.com/term/maze/369011)|||
-|[](https://thenounproject.com/term/tree/13391)|||
-|[](https://thenounproject.com/term/fish/105176)|||
-|[](https://thenounproject.com/term/mountains/356099)|||
-|[](https://thenounproject.com/term/full-moon/139157)|||
-|[](https://thenounproject.com/term/spear/11432)|||
-|[](https://thenounproject.com/term/shield/401806)|||
-|[](https://thenounproject.com/term/apple/408294)|||
-|[](https://thenounproject.com/term/flowers/121975)|||
-|[](https://thenounproject.com/term/factory/82308)|||
-|[](https://thenounproject.com/term/crow/627)|||
-|[](https://thenounproject.com/term/elephant/56598)|||
-|[](https://thenounproject.com/term/blowout-hair/190864)|||
-|[](https://thenounproject.com/search/?q=michelangelo&i=340290)|||
-|[](https://thenounproject.com/term/poppy/143635)|||
-|[](https://thenounproject.com/term/ballerina/330245)|||
-|[](https://thenounproject.com/term/water-lilly/195258)|||
-|[](https://thenounproject.com/term/hat/47454)|||
-|[](https://thenounproject.com/term/nest/175879)|||
-|[](https://thenounproject.com/term/icicle/8110)|||
-|[](https://thenounproject.com/term/carrot/105128)|||
-|[](https://thenounproject.com/term/arabesque/345353)|||
-|[](https://thenounproject.com/term/church/6220)|||
-|[]( https://en.wikipedia.org/wiki/A_(kana)#/media/File:Japanese_Hiragana_kyokashotai_A.svg)|||
+|[Shovel](https://thenounproject.com/term/shovel/117081)|[Lemon Liu](https://thenounproject.com/lemonliu)||
+|[Bee](https://thenounproject.com/term/bee/315963)|[Hycan](https://thenounproject.com/hyhyhehe)||
+|[Bridge](https://thenounproject.com/term/bridge/396486)|[iconsphere](https://thenounproject.com/iconsphere)||
+|[Dinosaur](https://thenounproject.com/term/dinosaur/13786)|[Jennifer Cozzette](https://thenounproject.com/jencozy)||
+|[Dollar](https://thenounproject.com/term/dollar/4037)|||
+|[Chalk](https://thenounproject.com/term/chalk/203045)|||
+|[Rainbow](https://thenounproject.com/term/rainbow/291572)|||
+|[Cloud](https://thenounproject.com/term/cloud/285528)|||
+|[Asteroid](https://thenounproject.com/term/asteroid/217648)|||
+|[Maze](https://thenounproject.com/term/maze/369011)|||
+|[Tree](https://thenounproject.com/term/tree/13391)|||
+|[Fish](https://thenounproject.com/term/fish/105176)|||
+|[Mountains](https://thenounproject.com/term/mountains/356099)|||
+|[Full Moon](https://thenounproject.com/term/full-moon/139157)|||
+|[Spear](https://thenounproject.com/term/spear/11432)|||
+|[Shield](https://thenounproject.com/term/shield/401806)|||
+|[Apple](https://thenounproject.com/term/apple/408294)|||
+|[Flowers](https://thenounproject.com/term/flowers/121975)|||
+|[Factory](https://thenounproject.com/term/factory/82308)|||
+|[Crow](https://thenounproject.com/term/crow/627)|||
+|[Elephant](https://thenounproject.com/term/elephant/56598)|||
+|[Blowout Hair](https://thenounproject.com/term/blowout-hair/190864)|||
+|[The Creation Of Adam](https://thenounproject.com/term/michelangelo/340290)|||
+|[Poppy](https://thenounproject.com/term/poppy/143635)|||
+|[Ballerina](https://thenounproject.com/term/ballerina/330245)|||
+|[Water lily](https://thenounproject.com/term/water-lilly/195258)|||
+|[Hat](https://thenounproject.com/term/hat/47454)|||
+|[Nest](https://thenounproject.com/term/nest/175879)|||
+|[Icicle](https://thenounproject.com/term/icicle/8110)|||
+|[Carrot](https://thenounproject.com/term/carrot/105128)|||
+|[Arabesque](https://thenounproject.com/term/arabesque/345353)|||
+|[Church](https://thenounproject.com/term/church/6220)|||
+|[A (kana)](https://en.wikipedia.org/wiki/A_(kana)#/media/File:Japanese_Hiragana_kyokashotai_A.svg)|||

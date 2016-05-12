@@ -14,3 +14,4 @@
 | Title | Artist | License |
 | ----- | ----- | ----- |
 |[Crumpled white paper texture](http://melemel.deviantart.com/art/Crumpled-white-paper-texture-85259388)|[melemel](http://melemel.deviantart.com)| [Unrestricted license](http://melemel.deviantart.com/art/Crumpled-white-paper-texture-85259388)|
+| [Common Sturgeon, Acipenser Sturio.](http://digitalcollections.nypl.org/items/510d47da-631b-a3d9-e040-e00a18064a99) | [Edward Donovan](http://digitalcollections.nypl.org/items/510d47da-631b-a3d9-e040-e00a18064a99) | [Public Domain](http://digitalcollections.nypl.org/items/510d47da-631b-a3d9-e040-e00a18064a99) |

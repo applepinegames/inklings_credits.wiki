@@ -66,3 +66,6 @@
 |[Refresh](https://thenounproject.com/term/refresh/9959/)|[Amos](https://thenounproject.com/amos)|[Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)|
 |[Flash](https://thenounproject.com/term/flash/101462/)|[artworkbean](https://thenounproject.com/artworkbean/) |[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Stopwatch](https://thenounproject.com/term/stopwatch/8152/)|[Lemon Liu](https://thenounproject.com/lemonliu)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[](https://thenounproject.com/term/shovel/117081)|||
+|[]()|||
+|[]()|||

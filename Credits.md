@@ -2,3 +2,7 @@
 * [Box2d](http://box2d.org/) - [zlib license](http://box2d.org/about/)
 * [Clipper](http://www.angusj.com/delphi/clipper.php) - [Boost Software License](http://www.angusj.com/delphi/clipper.php)
 * [cocos2d-x](http://www.cocos2d-x.org/) - [MIT license](http://www.cocos2d-x.org/reference/native-cpp/V3.2/index.html)
+* [cpp-lru-cache](https://github.com/lamerman/cpp-lru-cache) - [BSD License](https://github.com/lamerman/cpp-lru-cache/blob/master/LICENSE)
+* [FXAA](https://github.com/mattdesl/glsl-fxaa) - [MIT License](https://github.com/mattdesl/glsl-fxaa/blob/master/LICENSE.md)
+* [Google Test](https://github.com/google/googletest) - [BSD License](https://code.google.com/p/googletest/source/browse/trunk/LICENSE?r=593)
+* [Protobuf](https://developers.google.com/protocol-buffers/) - [BSD License](https://github.com/google/protobuf/blob/master/LICENSE)

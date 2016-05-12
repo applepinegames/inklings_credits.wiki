@@ -95,7 +95,7 @@
 |[](https://thenounproject.com/term/hat/47454)|||
 |[](https://thenounproject.com/term/nest/175879)|||
 |[](https://thenounproject.com/term/icicle/8110)|||
-|[]()|||
-|[]()|||
-|[]()|||
-|[]()|||
+|[](https://thenounproject.com/term/carrot/105128)|||
+|[](https://thenounproject.com/term/arabesque/345353)|||
+|[](https://thenounproject.com/term/church/6220)|||
+|[]( https://en.wikipedia.org/wiki/A_(kana)#/media/File:Japanese_Hiragana_kyokashotai_A.svg)|||

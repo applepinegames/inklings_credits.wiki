@@ -29,8 +29,8 @@
 | Title | Artist | License |
 | ----- | ----- | ----- |
 |[Lock](https://thenounproject.com/term/lock/45576/)|[useiconic.com](https://thenounproject.com/useiconic.com)| [CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-||||
-||||
+|[Information](https://thenounproject.com/term/information/910/)|[Philipp Süß](https://thenounproject.com/gimsech/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Arrow](https://thenounproject.com/term/arrow/31937/)|Simple Icons](https://thenounproject.com/SimpleIcons/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 ||||
 ||||
 ||||

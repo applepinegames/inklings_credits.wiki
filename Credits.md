@@ -56,7 +56,7 @@
 |[Songs for Little People](https://www.flickr.com/photos/britishlibrary/11138798224)|[Helen Stratton](https://www.flickr.com/photos/britishlibrary/11138798224)|[Public Domain](https://www.flickr.com/photos/britishlibrary/11138798224)|
 |[Songs for Little People](https://www.flickr.com/photos/britishlibrary/11143625774)|[Helen Stratton](https://www.flickr.com/photos/britishlibrary/11143625774)|[Public Domain](https://www.flickr.com/photos/britishlibrary/11143625774)|
 |[Songs for Little People](https://www.flickr.com/photos/britishlibrary/11141058174)|[Helen Stratton](https://www.flickr.com/photos/britishlibrary/11141058174)|[Public Domain](https://www.flickr.com/photos/britishlibrary/11141058174)|
-
+|[Second Jungle Book Cover](http://digitalcollections.nypl.org/items/f94938b0-f4d6-0131-9600-58d385a7b928)|[John Lockwood Kipling](http://digitalcollections.nypl.org/items/f94938b0-f4d6-0131-9600-58d385a7b928)|[Public Domain](http://digitalcollections.nypl.org/items/f94938b0-f4d6-0131-9600-58d385a7b928)|
 
 #Icons
 | Title | Artist | License |

@@ -67,54 +67,56 @@
 #Icons
 | Title | Artist | License |
 | ----- | ----- | ----- |
-|[Lock](https://thenounproject.com/term/lock/45576/)|[useiconic.com](https://thenounproject.com/useiconic.com)| [CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Information](https://thenounproject.com/term/information/910/)|[Philipp Süß](https://thenounproject.com/gimsech/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Arrow](https://thenounproject.com/term/arrow/31937/)|[Simple Icons](https://thenounproject.com/SimpleIcons/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Bomb](https://thenounproject.com/term/bomb/182196/)|[Egorova Valentina](https://thenounproject.com/OctoFox/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Bug](https://thenounproject.com/term/bug/227998/)|[Aha-Soft](https://thenounproject.com/ahasoft/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Cog](https://thenounproject.com/term/cog/45864/)|[useiconic.com](https://thenounproject.com/useiconic.com)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Close](https://thenounproject.com/term/close/82442/)|[Dmitry Mamaev](https://thenounproject.com/shushpo)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Pickaxe](https://thenounproject.com/term/dig/85674/)|[Andrew Searles](https://thenounproject.com/acsearles/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Arrow](https://thenounproject.com/term/arrow/95692/)|[Hafizh](https://thenounproject.com/hfzh/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Ghost](https://thenounproject.com/term/ghost/147381/)|[Eward Somers](https://thenounproject.com/eward2)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Portal](https://thenounproject.com/term/portal/63273/)|[Andrew Hainen](https://thenounproject.com/ahainen)|[Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)|
-|[Refresh](https://thenounproject.com/term/refresh/9959/)|[Amos](https://thenounproject.com/amos)|[Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)|
-|[Flash](https://thenounproject.com/term/flash/101462/)|[artworkbean](https://thenounproject.com/artworkbean/) |[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Stopwatch](https://thenounproject.com/term/stopwatch/8152/)|[Lemon Liu](https://thenounproject.com/lemonliu)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Shovel](https://thenounproject.com/term/shovel/117081)|[Lemon Liu](https://thenounproject.com/lemonliu)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Bee](https://thenounproject.com/term/bee/315963)|[Hycan](https://thenounproject.com/hyhyhehe)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Bridge](https://thenounproject.com/term/bridge/396486)|[iconsphere](https://thenounproject.com/iconsphere)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Dinosaur](https://thenounproject.com/term/dinosaur/13786)|[Jennifer Cozzette](https://thenounproject.com/jencozy)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Money Bag](https://thenounproject.com/term/money-bag/338651)|[Yu luck](https://thenounproject.com/yuluck)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Chalk](https://thenounproject.com/term/chalk/203045)|[Krista Quiroga](https://thenounproject.com/kristaquiroga)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Rainbow](https://thenounproject.com/term/rainbow/291572)|[Michal Beno](https://thenounproject.com/mikkimikki)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Cloud](https://thenounproject.com/term/cloud/285528)|[Cristiano Zoucas](https://thenounproject.com/cristiano.zoucas)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Asteroid](https://thenounproject.com/term/asteroid/217648)|[anbileru adaleru](https://thenounproject.com/pronoun)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Maze](https://thenounproject.com/term/maze/369011)|[Juan Pablo Bravo](https://thenounproject.com/bravo)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Tree](https://thenounproject.com/term/tree/13391)|[Ana María Lora Macias](https://thenounproject.com/analalora)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Fish](https://thenounproject.com/term/fish/105176)|[Creative Stall](https://thenounproject.com/creativestall)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Mountains](https://thenounproject.com/term/mountains/356099)|[susana](https://thenounproject.com/lafulanitadetal)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Full Moon](https://thenounproject.com/term/full-moon/139157)|[MarkieAnn Packer](https://thenounproject.com/MarkieAnn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Spear](https://thenounproject.com/term/spear/11432)|[Stephen Copinger](https://thenounproject.com/S-Copinger)|[Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)|
-|[Shield](https://thenounproject.com/term/shield/401806)|[Shahriar Emil](https://thenounproject.com/shahriaremil)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Apple](https://thenounproject.com/term/apple/408294)|[Nikita Kozin](https://thenounproject.com/kozinn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Flowers](https://thenounproject.com/term/flowers/121975)|[Anna Nebbiati](https://thenounproject.com/annanebbia)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Factory](https://thenounproject.com/term/factory/82308)|[Steve Morris](https://thenounproject.com/stevemorris)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Crow](https://thenounproject.com/term/crow/627)|[Edward Boatman](https://thenounproject.com/edward)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Elephant](https://thenounproject.com/term/elephant/56598)|[m. turan ercan](https://thenounproject.com/mte)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Blowout Hair](https://thenounproject.com/term/blowout-hair/190864)|[Madeleine Bennett](https://thenounproject.com/madeleine.bennett)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[The Creation Of Adam](https://thenounproject.com/term/michelangelo/340290)|[Priscilla Alves](https://thenounproject.com/priscilla3)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Poppy](https://thenounproject.com/term/poppy/143635)|[Anna Hatzisavas](https://thenounproject.com/annahatzisavas)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Ballerina](https://thenounproject.com/term/ballerina/330245)|[Nikita Kozin](https://thenounproject.com/kozinn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Water lilly](https://thenounproject.com/term/water-lilly/195258)|[Nicole Portantiere](https://thenounproject.com/NicolePortantiere)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Hat](https://thenounproject.com/term/hat/47454)|[Norbert de Graaff](https://thenounproject.com/norbert.degraaff)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Nest](https://thenounproject.com/term/nest/175879)|[Friedrich Santana](https://thenounproject.com/friedrichsantana)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Icicle](https://thenounproject.com/term/icicle/8110)|[Anna Weiss](https://thenounproject.com/The%20Moza)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Carrot](https://thenounproject.com/term/carrot/105128)|[Creative Stall](https://thenounproject.com/creativestall)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Arabesque](https://thenounproject.com/term/arabesque/345353)|[Sévag Malkedjian](https://thenounproject.com/sevag)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-|[Church](https://thenounproject.com/term/church/6220)|[Richard C. Vervoorn](https://thenounproject.com/r.c.vervoorn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[A (kana)](https://en.wikipedia.org/wiki/A_(kana)#/media/File:Japanese_Hiragana_kyokashotai_A.svg)|[Squilibob](https://en.wikipedia.org/wiki/User:Squilibob)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Apple](https://thenounproject.com/term/apple/408294)|[Nikita Kozin](https://thenounproject.com/kozinn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Arabesque](https://thenounproject.com/term/arabesque/345353)|[Sévag Malkedjian](https://thenounproject.com/sevag)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Arrow](https://thenounproject.com/term/arrow/31937/)|[Simple Icons](https://thenounproject.com/SimpleIcons/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Arrow](https://thenounproject.com/term/arrow/95692/)|[Hafizh](https://thenounproject.com/hfzh/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Asteroid](https://thenounproject.com/term/asteroid/217648)|[anbileru adaleru](https://thenounproject.com/pronoun)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Ballerina](https://thenounproject.com/term/ballerina/330245)|[Nikita Kozin](https://thenounproject.com/kozinn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Bee](https://thenounproject.com/term/bee/315963)|[Hycan](https://thenounproject.com/hyhyhehe)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Blowout Hair](https://thenounproject.com/term/blowout-hair/190864)|[Madeleine Bennett](https://thenounproject.com/madeleine.bennett)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Bomb](https://thenounproject.com/term/bomb/182196/)|[Egorova Valentina](https://thenounproject.com/OctoFox/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Bridge](https://thenounproject.com/term/bridge/396486)|[iconsphere](https://thenounproject.com/iconsphere)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Bug](https://thenounproject.com/term/bug/227998/)|[Aha-Soft](https://thenounproject.com/ahasoft/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Carrot](https://thenounproject.com/term/carrot/105128)|[Creative Stall](https://thenounproject.com/creativestall)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Chalk](https://thenounproject.com/term/chalk/203045)|[Krista Quiroga](https://thenounproject.com/kristaquiroga)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Church](https://thenounproject.com/term/church/6220)|[Richard C. Vervoorn](https://thenounproject.com/r.c.vervoorn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Close](https://thenounproject.com/term/close/82442/)|[Dmitry Mamaev](https://thenounproject.com/shushpo)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Cloud](https://thenounproject.com/term/cloud/285528)|[Cristiano Zoucas](https://thenounproject.com/cristiano.zoucas)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Cog](https://thenounproject.com/term/cog/45864/)|[useiconic.com](https://thenounproject.com/useiconic.com)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Crow](https://thenounproject.com/term/crow/627)|[Edward Boatman](https://thenounproject.com/edward)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Dinosaur](https://thenounproject.com/term/dinosaur/13786)|[Jennifer Cozzette](https://thenounproject.com/jencozy)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Elephant](https://thenounproject.com/term/elephant/56598)|[m. turan ercan](https://thenounproject.com/mte)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Factory](https://thenounproject.com/term/factory/82308)|[Steve Morris](https://thenounproject.com/stevemorris)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Fish](https://thenounproject.com/term/fish/105176)|[Creative Stall](https://thenounproject.com/creativestall)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Flash](https://thenounproject.com/term/flash/101462/)|[artworkbean](https://thenounproject.com/artworkbean/) |[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Flowers](https://thenounproject.com/term/flowers/121975)|[Anna Nebbiati](https://thenounproject.com/annanebbia)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Full Moon](https://thenounproject.com/term/full-moon/139157)|[MarkieAnn Packer](https://thenounproject.com/MarkieAnn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Ghost](https://thenounproject.com/term/ghost/147381/)|[Eward Somers](https://thenounproject.com/eward2)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Hat](https://thenounproject.com/term/hat/47454)|[Norbert de Graaff](https://thenounproject.com/norbert.degraaff)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Icicle](https://thenounproject.com/term/icicle/8110)|[Anna Weiss](https://thenounproject.com/The%20Moza)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Infinity](https://thenounproject.com/term/infinity/43512/)|[Chang Kim](https://thenounproject.com/changkyun)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Information](https://thenounproject.com/term/information/910/)|[Philipp Süß](https://thenounproject.com/gimsech/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Lock](https://thenounproject.com/term/lock/45576/)|[useiconic.com](https://thenounproject.com/useiconic.com)| [CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Maze](https://thenounproject.com/term/maze/369011)|[Juan Pablo Bravo](https://thenounproject.com/bravo)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Money Bag](https://thenounproject.com/term/money-bag/338651)|[Yu luck](https://thenounproject.com/yuluck)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Mountains](https://thenounproject.com/term/mountains/356099)|[susana](https://thenounproject.com/lafulanitadetal)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Nest](https://thenounproject.com/term/nest/175879)|[Friedrich Santana](https://thenounproject.com/friedrichsantana)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Pickaxe](https://thenounproject.com/term/dig/85674/)|[Andrew Searles](https://thenounproject.com/acsearles/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Poppy](https://thenounproject.com/term/poppy/143635)|[Anna Hatzisavas](https://thenounproject.com/annahatzisavas)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Portal](https://thenounproject.com/term/portal/63273/)|[Andrew Hainen](https://thenounproject.com/ahainen)|[Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)|
 |[Prohibited Sign](https://thenounproject.com/term/prohibited-sign/145104/)|[Creative Stall](https://thenounproject.com/creativestall)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Rainbow](https://thenounproject.com/term/rainbow/291572)|[Michal Beno](https://thenounproject.com/mikkimikki)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Refresh](https://thenounproject.com/term/refresh/9959/)|[Amos](https://thenounproject.com/amos)|[Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)|
+|[Shield](https://thenounproject.com/term/shield/401806)|[Shahriar Emil](https://thenounproject.com/shahriaremil)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Shovel](https://thenounproject.com/term/shovel/117081)|[Lemon Liu](https://thenounproject.com/lemonliu)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Spear](https://thenounproject.com/term/spear/11432)|[Stephen Copinger](https://thenounproject.com/S-Copinger)|[Public Domain](https://creativecommons.org/publicdomain/zero/1.0/)|
 |[Star](https://thenounproject.com/term/star/431/)|[Edward Boatman](https://thenounproject.com/edward)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Stopwatch](https://thenounproject.com/term/stopwatch/8152/)|[Lemon Liu](https://thenounproject.com/lemonliu)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[The Creation Of Adam](https://thenounproject.com/term/michelangelo/340290)|[Priscilla Alves](https://thenounproject.com/priscilla3)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Tree](https://thenounproject.com/term/tree/13391)|[Ana María Lora Macias](https://thenounproject.com/analalora)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Water lilly](https://thenounproject.com/term/water-lilly/195258)|[Nicole Portantiere](https://thenounproject.com/NicolePortantiere)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+
+
 # Sounds 

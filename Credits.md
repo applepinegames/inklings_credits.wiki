@@ -116,5 +116,5 @@
 |[A (kana)](https://en.wikipedia.org/wiki/A_(kana)#/media/File:Japanese_Hiragana_kyokashotai_A.svg)|[Squilibob](https://en.wikipedia.org/wiki/User:Squilibob)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Infinity](https://thenounproject.com/term/infinity/43512/)|[Chang Kim](https://thenounproject.com/changkyun)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Prohibited Sign](https://thenounproject.com/term/prohibited-sign/145104/)|[Creative Stall](https://thenounproject.com/creativestall)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-
+|[Star](https://thenounproject.com/term/star/431/)|[Edward Boatman](https://thenounproject.com/edward)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 # Sounds 

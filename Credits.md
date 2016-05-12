@@ -10,6 +10,11 @@
 |[LiquidFun](http://google.github.io/liquidfun/)|[zlib license](http://box2d.org/about/)|
 |[Protobuf](https://developers.google.com/protocol-buffers/)|[BSD License](https://github.com/google/protobuf/blob/master/LICENSE)|
 
+#Font
+| Name | Foundry | License |
+| ----- | ----- | ----- |
+|[Bebas Neue](http://www.fontfabric.com/bebas-neue/)|[Fontfabric](http://www.fontfabric.com/)|[Fontfabric Freeware License](http://www.fontsquirrel.com/license/bebas-neue)|
+
 #Art
 | Title | Artist | License |
 | ----- | ----- | ----- |

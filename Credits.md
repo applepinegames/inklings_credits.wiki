@@ -36,8 +36,8 @@
 |[Lock](https://thenounproject.com/term/lock/45576/)|[useiconic.com](https://thenounproject.com/useiconic.com)| [CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Information](https://thenounproject.com/term/information/910/)|[Philipp Süß](https://thenounproject.com/gimsech/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Arrow](https://thenounproject.com/term/arrow/31937/)|[Simple Icons](https://thenounproject.com/SimpleIcons/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
-||||
-||||
-||||
-||||
-||||
+|[Bomb](https://thenounproject.com/term/bomb/182196/)|[Egorova Valentina](https://thenounproject.com/OctoFox/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Bug](https://thenounproject.com/term/bug/227998/)|[Aha-Soft](https://thenounproject.com/ahasoft/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Cog](https://thenounproject.com/term/cog/45864/)|[useiconic.com](https://thenounproject.com/useiconic.com)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Close](https://thenounproject.com/term/close/82442/)|[Dmitry Mamaev](https://thenounproject.com/shushpo)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Pickaxe](https://thenounproject.com/term/dig/85674/)|[Andrew Searles](https://thenounproject.com/acsearles/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|

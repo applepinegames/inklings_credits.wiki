@@ -52,6 +52,10 @@
 |[Moraea sordescens](http://digitalcollections.nypl.org/items/510d47dd-f1c2-a3d9-e040-e00a18064a99)|[Pierre-Joseph Redouté](http://digitalcollections.nypl.org/items/510d47dd-f1c2-a3d9-e040-e00a18064a99)|[Public Domain](http://digitalcollections.nypl.org/items/510d47dd-f1c2-a3d9-e040-e00a18064a99)|
 |[Diasia iridifolia](http://digitalcollections.nypl.org/items/510d47dd-f19c-a3d9-e040-e00a18064a99)|[Pierre-Joseph Redouté](http://digitalcollections.nypl.org/items/510d47dd-f19c-a3d9-e040-e00a18064a99)|[Public Domain](http://digitalcollections.nypl.org/items/510d47dd-f19c-a3d9-e040-e00a18064a99)|
 |[Ixia grandiflora](http://digitalcollections.nypl.org/items/510d47dd-f07c-a3d9-e040-e00a18064a99)|[Pierre-Joseph Redouté](http://digitalcollections.nypl.org/items/510d47dd-f07c-a3d9-e040-e00a18064a99)|[Public Domain](http://digitalcollections.nypl.org/items/510d47dd-f07c-a3d9-e040-e00a18064a99)|
+|[Songs for Little People](https://www.flickr.com/photos/britishlibrary/11139197046)|[Helen Stratton](https://www.flickr.com/photos/britishlibrary/11139197046)|[Public Domain](https://www.flickr.com/photos/britishlibrary/11139197046)|
+|[Songs for Little People](https://www.flickr.com/photos/britishlibrary/11138798224)|[Helen Stratton](https://www.flickr.com/photos/britishlibrary/11138798224)|[Public Domain](https://www.flickr.com/photos/britishlibrary/11138798224)|
+|[Songs for Little People](https://www.flickr.com/photos/britishlibrary/11143625774)|[Helen Stratton](https://www.flickr.com/photos/britishlibrary/11143625774)|[Public Domain](https://www.flickr.com/photos/britishlibrary/11143625774)|
+|[Songs for Little People](https://www.flickr.com/photos/britishlibrary/11141058174)|[Helen Stratton](https://www.flickr.com/photos/britishlibrary/11141058174)|[Public Domain](https://www.flickr.com/photos/britishlibrary/11141058174)|
 
 
 #Icons

@@ -67,5 +67,35 @@
 |[Flash](https://thenounproject.com/term/flash/101462/)|[artworkbean](https://thenounproject.com/artworkbean/) |[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Stopwatch](https://thenounproject.com/term/stopwatch/8152/)|[Lemon Liu](https://thenounproject.com/lemonliu)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[](https://thenounproject.com/term/shovel/117081)|||
+|[](https://thenounproject.com/term/bee/315963)|||
+|[](https://thenounproject.com/term/bridge/396486)|||
+|[](https://thenounproject.com/term/dinosaur/13786)|||
+|[](https://thenounproject.com/term/dollar/4037)|||
+|[](https://thenounproject.com/term/chalk/203045)|||
+|[](https://thenounproject.com/term/rainbow/291572)|||
+|[](https://thenounproject.com/term/cloud/285528)|||
+|[](https://thenounproject.com/term/asteroid/217648)|||
+|[](https://thenounproject.com/term/maze/369011)|||
+|[](https://thenounproject.com/term/tree/13391)|||
+|[](https://thenounproject.com/term/fish/105176)|||
+|[](https://thenounproject.com/term/mountains/356099)|||
+|[](https://thenounproject.com/term/full-moon/139157)|||
+|[](https://thenounproject.com/term/spear/11432)|||
+|[](https://thenounproject.com/term/shield/401806)|||
+|[](https://thenounproject.com/term/apple/408294)|||
+|[](https://thenounproject.com/term/flowers/121975)|||
+|[](https://thenounproject.com/term/factory/82308)|||
+|[](https://thenounproject.com/term/crow/627)|||
+|[](https://thenounproject.com/term/elephant/56598)|||
+|[](https://thenounproject.com/term/blowout-hair/190864)|||
+|[](https://thenounproject.com/search/?q=michelangelo&i=340290)|||
+|[](https://thenounproject.com/term/poppy/143635)|||
+|[](https://thenounproject.com/term/ballerina/330245)|||
+|[](https://thenounproject.com/term/water-lilly/195258)|||
+|[](https://thenounproject.com/term/hat/47454)|||
+|[](https://thenounproject.com/term/nest/175879)|||
+|[](https://thenounproject.com/term/icicle/8110)|||
+|[]()|||
+|[]()|||
 |[]()|||
 |[]()|||

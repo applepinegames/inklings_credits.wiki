@@ -41,3 +41,5 @@
 |[Cog](https://thenounproject.com/term/cog/45864/)|[useiconic.com](https://thenounproject.com/useiconic.com)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Close](https://thenounproject.com/term/close/82442/)|[Dmitry Mamaev](https://thenounproject.com/shushpo)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Pickaxe](https://thenounproject.com/term/dig/85674/)|[Andrew Searles](https://thenounproject.com/acsearles/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Arrow](https://thenounproject.com/term/arrow/95692/)|[Hafizh](https://thenounproject.com/hfzh/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|||[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|

@@ -30,11 +30,11 @@
 | [Grey Gurnard, Trigla Gurnardus.](http://digitalcollections.nypl.org/items/510d47da-62ec-a3d9-e040-e00a18064a99) | [Edward Donovan](http://digitalcollections.nypl.org/items/510d47da-62ec-a3d9-e040-e00a18064a99) | [Public Domain](http://digitalcollections.nypl.org/items/510d47da-62ec-a3d9-e040-e00a18064a99) |
 | [Smoke](http://powstudios.com/content/smoke-animation-pack-1) | [Pow Studios](http://powstudios.com/) | [Attribution license](http://powstudios.com/content/smoke-animation-pack-1) |
 |[From the Earth to the Moon direct in ninety-seven hours and twenty minutes, and a trip round it](https://www.flickr.com/photos/internetarchivebookimages/14803012983)|[Jules Verne](https://www.flickr.com/photos/internetarchivebookimages/14803012983)|[Public domain](https://www.flickr.com/photos/internetarchivebookimages/14803012983)|
-||||
-||||
-||||
-||||
-||||
+|[Several Circles](https://en.wikipedia.org/wiki/Wassily_Kandinsky#/media/File:Vassily_Kandinsky,_1926_-_Several_Circles,_Gugg_0910_25.jpg)|[Wassily Kandinsky](https://en.wikipedia.org/wiki/Wassily_Kandinsky)|[Public Domain](https://creativecommons.org/publicdomain/zero/1.0/) |
+|[Pyrrhic dance](http://digitalcollections.nypl.org/items/510d47d9-67f7-a3d9-e040-e00a18064a99)|[Thomas Baxter](http://digitalcollections.nypl.org/items/510d47d9-67f7-a3d9-e040-e00a18064a99)|[Public Domain](http://digitalcollections.nypl.org/items/510d47d9-67f7-a3d9-e040-e00a18064a99)|
+|[Watt's first rotary engine, 1769](http://digitalcollections.nypl.org/items/c3f3a43a-2162-565c-e040-e00a18066818)"|[Elijah Galloway](http://digitalcollections.nypl.org/items/c3f3a43a-2162-565c-e040-e00a18066818)|[Public Domain](http://digitalcollections.nypl.org/items/c3f3a43a-2162-565c-e040-e00a18066818)|
+|[Blank page](http://digitalcollections.nypl.org/items/510d47e3-c921-a3d9-e040-e00a18064a99)|[New York Public Library](http://digitalcollections.nypl.org/items/510d47e3-c921-a3d9-e040-e00a18064a99)|[Public Domain](http://digitalcollections.nypl.org/items/510d47e3-c921-a3d9-e040-e00a18064a99)|
+|[Dandy boy](https://commons.wikimedia.org/wiki/Category:Miyagawa_Choshun#/media/File:%27A_Young_Dandy%27_by_Miyagawa_Choshun.jpg)|[Miyagawa Choshun](https://en.wikipedia.org/wiki/Miyagawa_Ch%C5%8Dshun)|[Public Domain](https://commons.wikimedia.org/wiki/Category:Miyagawa_Choshun#/media/File:%27A_Young_Dandy%27_by_Miyagawa_Choshun.jpg)|
 ||||
 ||||
 

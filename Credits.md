@@ -35,9 +35,10 @@
 |[Watt's first rotary engine, 1769](http://digitalcollections.nypl.org/items/c3f3a43a-2162-565c-e040-e00a18066818)"|[Elijah Galloway](http://digitalcollections.nypl.org/items/c3f3a43a-2162-565c-e040-e00a18066818)|[Public Domain](http://digitalcollections.nypl.org/items/c3f3a43a-2162-565c-e040-e00a18066818)|
 |[Blank page](http://digitalcollections.nypl.org/items/510d47e3-c921-a3d9-e040-e00a18064a99)|[Flavius Josephus](http://digitalcollections.nypl.org/items/510d47e3-c921-a3d9-e040-e00a18064a99)|[Public Domain](http://digitalcollections.nypl.org/items/510d47e3-c921-a3d9-e040-e00a18064a99)|
 |[Dandy boy](https://commons.wikimedia.org/wiki/Category:Miyagawa_Choshun#/media/File:%27A_Young_Dandy%27_by_Miyagawa_Choshun.jpg)|[Miyagawa Choshun](https://en.wikipedia.org/wiki/Miyagawa_Ch%C5%8Dshun)|[Public Domain](https://commons.wikimedia.org/wiki/Category:Miyagawa_Choshun#/media/File:%27A_Young_Dandy%27_by_Miyagawa_Choshun.jpg)|
+|[De pruimenboomgaard te Kameido-Rijksmuseum](https://commons.wikimedia.org/wiki/File:De_pruimenboomgaard_te_Kameido-Rijksmuseum_RP-P-1956-743.jpeg)|[Utagawa Hiroshige](https://en.wikipedia.org/wiki/Hiroshige)|[Public Domain](https://commons.wikimedia.org/wiki/File:De_pruimenboomgaard_te_Kameido-Rijksmuseum_RP-P-1956-743.jpeg)|
+|[Edgar Germain Hilaire Degas 074](https://commons.wikimedia.org/wiki/Edgar_Degas#/media/File:Edgar_Germain_Hilaire_Degas_074.jpg)|[Edgar Degas](https://en.wikipedia.org/wiki/Edgar_Degas)|[Public Domain](https://commons.wikimedia.org/wiki/Edgar_Degas#/media/File:Edgar_Germain_Hilaire_Degas_074.jpg)|
+|[Nympheas Seerosen](https://commons.wikimedia.org/wiki/Category:Water_Lilies_by_Claude_Monet#/media/File:Claude_Monet_Nymph%C3%A9as_Seerosen_1915_Neue_Pinakothek_Munich_M%C3%BCnchen.JPG)|[Claude Monet](https://en.wikipedia.org/wiki/Claude_Monet)|[Public Domain](https://commons.wikimedia.org/wiki/Category:Water_Lilies_by_Claude_Monet#/media/File:Claude_Monet_Nymph%C3%A9as_Seerosen_1915_Neue_Pinakothek_Munich_M%C3%BCnchen.JPG)|
 ||||
-||||
-
 
 #Icons
 | Title | Artist | License |

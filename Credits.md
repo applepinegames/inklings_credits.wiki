@@ -92,6 +92,7 @@
 |[Elephant](https://thenounproject.com/term/elephant/56598)|[m. turan ercan](https://thenounproject.com/mte)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Factory](https://thenounproject.com/term/factory/82308)|[Steve Morris](https://thenounproject.com/stevemorris)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Fish](https://thenounproject.com/term/fish/105176)|[Creative Stall](https://thenounproject.com/creativestall)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
+|[Flag](https://thenounproject.com/term/flag/49513)|[Alexander Smith](https://thenounproject.com/alexander3)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Flash](https://thenounproject.com/term/flash/101462/)|[artworkbean](https://thenounproject.com/artworkbean/) |[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Flowers](https://thenounproject.com/term/flowers/121975)|[Anna Nebbiati](https://thenounproject.com/annanebbia)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
 |[Full Moon](https://thenounproject.com/term/full-moon/139157)|[MarkieAnn Packer](https://thenounproject.com/MarkieAnn)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|

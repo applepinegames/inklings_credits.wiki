@@ -1,12 +1,3 @@
-#People
-| | |
-| ----- | ----- |
-| Creators | Max and Zak Nelson|
-| Thanks to | Julie, Ali, Alex, Dad, Tina |
-| Special thanks to | Mom |
-| Testers | Eli, Kyle, Lee, Alek, Tim, Julie |
-
-
 #Code
 | Code | License |
 | ----- | ----- |

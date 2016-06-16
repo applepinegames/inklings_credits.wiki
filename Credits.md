@@ -1,5 +1,4 @@
 #People
-| Role | Names |
 | ----- | ----- |
 | Creators | Max and Zak Nelson|
 | Thanks to | Julie, Ali, Alex, Dad, Tina |

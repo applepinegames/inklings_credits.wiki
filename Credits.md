@@ -1,3 +1,9 @@
+#People
+| Role | Names |
+| ----- | ----- |
+| Creators | Max and Zak Nelson|
+
+
 #Code
 | Code | License |
 | ----- | ----- |

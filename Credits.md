@@ -138,4 +138,5 @@
 |[Portal gun sounds](http://99sounds.org/interspace/)|[99Sounds](http://99sounds.org/)|[License](http://99sounds.org/interspace/)|
 |[Preqwal](http://stratfordct.bandcamp.com/track/preqwal-midnight-sky)|[Midnight Sky from Stratford Ct. Melior](http://stratfordct.bandcamp.com/album/stratford-ct-melior)|[CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/)|
 |[Splash](http://www.freesound.org/people/qubodup/sounds/212143/)|[qubodup](http://www.freesound.org/people/qubodup/)|[Public Domain](http://creativecommons.org/publicdomain/zero/1.0/)|
+|[Tears Like Crystals Fallin'](http://stratfordct.bandcamp.com/track/timid-soul-tears-like-crystals-fallin)|[Timid Soul from Stratford Ct. Melior](http://stratfordct.bandcamp.com/album/stratford-ct-melior)|[CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/)|
 |[Waterdrop](http://www.freesound.org/people/Porphyr/sounds/191678/)|[Porphyr](http://www.freesound.org/people/Porphyr/)|[CC BY 3.0 US](http://creativecommons.org/licenses/by/3.0/us/)|
